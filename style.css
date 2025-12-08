@@ -1,0 +1,518 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    user-select: none;
+}
+nav
+{
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+}
+nav ul img
+{
+    height: 40px;
+}
+nav ul li
+{
+    display: inline;
+    padding: 0 75px;
+    justify-content: space-evenly;
+}
+@media (max-width: 480px)
+{
+    nav
+    {
+        flex-direction: column;
+    }
+    nav ul
+    {
+        flex-direction: column;
+        gap: 10px;
+    }
+    nav ul img
+    {
+        width: 100%;
+    }
+    nav ul li
+    {
+        padding: 5px 5px;
+        font-size: 16px;
+    }
+    nav ul button
+    {
+        margin-top: 10px;
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+}
+.hero h1
+{
+    margin-top: 5.7px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.hero p
+{
+    margin-top: 4px 0;
+    padding: 4px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.hero button
+{
+    background-color: #A9BE66;
+    padding: 10px 14px;
+    border-radius: 20px;
+    border: none;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+@media(max-width: 480px)
+{
+    .hero h1
+    {
+        font-size: 22px;
+    }
+    .hero p
+    {
+        font-size: 14px;
+        text-align: center;
+    }
+    .hero button
+    {
+        width: 60%;
+        padding: 10px;
+        margin-left: 65px;
+    }
+}
+.photo
+{
+    flex: 1;
+    position: relative;
+}
+.photo-left
+{
+    position: absolute;
+    right: 1px;
+    height: 45%;
+    width: 62%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.photo-right
+{
+    margin-left: 145px;
+    margin-top: 200px;
+}
+@media (max-width: 480px)
+{
+    .photo-left img,
+    .photo-right img
+    {
+        margin-top: 25px;
+        width: 80%;
+        height: auto;
+        margin-left: 20px;
+    }
+    .photo-right
+    {
+        margin-top: 20px;
+        margin-left: 0;
+    }
+    .service h1
+    {
+        font-size: 22px;
+        text-align: center;
+    }
+    .service p
+    {
+        font-size: 13px;
+    }
+}
+.service
+{
+    margin-top: 4%;
+}
+.service h1
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.service p
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.customers
+{
+  width: 100%;
+  padding: 10px 0;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 15px;
+}
+.customer
+{
+  width: 30%;
+  border: solid;
+  border-radius: 25px;
+  padding: 10px 5px;
+  transition: all 1s linear;
+}
+.customer1
+{
+  height: 250px;
+  width: 250px;
+  border-radius: 50%;
+  background-image: url("one.png");
+  background-size: cover;
+}
+.customer2
+{
+  height: 250px;
+  width: 250px;
+  border-radius: 50%;
+  background-image: url("two.png");
+  background-size: cover;
+}
+.customer3
+{
+  height: 250px;
+  width: 250px;
+  border-radius: 50%;
+  background-image: url("three.png");
+  background-size: cover;
+}
+.customers .customer .review
+{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+}
+.customers .customer .img-center
+{
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.customers .customer:hover
+{
+  background-color: grey;
+}
+@media (max-width: 480px)
+{
+    .customers
+    {
+        flex-direction: column;
+    }
+    .customer
+    {
+        width: 90%;
+        padding: 20px;
+    }
+    .customer1, .customer2, .customer3
+    {
+        width: 150px;
+        height: 150px;
+    }
+}
+.our h1
+{
+    margin-top: 4%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.our p
+{
+    padding: 1.5px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.rooms
+{
+  width: 100%;
+  padding: 10px 0;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 15px;
+}
+.room
+{
+  width: 30%;
+  border: solid;
+  border-radius: 25px;
+  padding: 10px 5px;
+  transition: all 1s linear;
+}
+.room1
+{
+  height: 300px;
+  width: 150x;
+  background-image: url("room1.png");
+  background-size: cover;
+}
+.room2
+{
+  height: 300px;
+  width: 150x;
+  background-image: url("room2.png");
+  background-size: cover;
+}
+.room3
+{
+  height: 300px;
+  width: 150x;
+  background-image: url("room3.png");
+  background-size: cover;
+}
+.customers .customer .room-center
+{
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.rooms .room:hover
+{
+  background-color: goldenrod;
+}
+@media (max-width: 480px)
+{
+    .our h1
+    {
+        font-size: 22px;
+        text-align: center;
+    }
+    .our p
+    {
+        font-size: 12px;
+    }
+    .rooms
+    {
+        flex-direction: column;
+    }
+    .room
+    {
+        width: 50%;
+        padding: 20px;
+    }
+    .room1, .room2, .room3
+    {
+        width: 140px;
+        height: 150px;
+    }
+}
+.watch h1,p
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+@media (max-width: 480px)
+{
+    .watch h1
+    {
+        font-size: 22px;
+        text-align: center;
+    }
+    .watch p
+    {
+        font-size: 13px;
+    }
+}
+.section
+{
+    width: 70%;
+    margin: auto;
+    display: flex;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    font-family: sans-serif;
+}
+.left-section
+{
+    margin-top: 35px;
+    position: relative;
+    width: 50%;
+    height: 450px;
+}
+.background-img
+{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.right-section
+{
+    width: 50%;
+    padding: 60px 60px 60px 50px;
+}
+.brand
+{
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+.text
+{
+    font-size: 17px;
+    line-height: 1.7;
+    color: #333;
+    margin-bottom: 40px;
+}
+.author
+{
+    font-size: 25px;
+    font-weight: 700;
+}
+@media (max-width: 768px)
+{
+    .section
+    {
+        flex-direction: column;
+    }
+    .left-section
+    {
+        width: 100%;
+        height: 300px;
+    }
+    .right-section
+    {
+        width: 100%;
+        padding: 30px;
+        text-align: left;
+    }
+    .brand
+    {
+        font-size: 32px;
+    }
+    .text
+    {
+        font-size: 16px;
+    }
+    .author
+    {
+        font-size: 18px;
+    }
+}
+.contact-section
+{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 60px 20px;
+}
+.contact-container
+{
+    width: 100%;
+    max-width: 1200px;
+    display: flex;
+    gap: 60px;
+    align-items: center;
+}
+.contact-text
+{
+    flex: 1;
+}
+.contact-text h4
+{
+    letter-spacing: 2px;
+    font-size: 14px;
+    color: gray;
+}
+.contact-text h1
+{
+    font-size: 36px;
+    line-height: 1.3;
+    margin: 10px 0 20px;
+    font-weight: 700;
+}
+.contact-text p
+{
+    color: grey;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+form
+{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+form input, form textarea
+{
+    width: 100%;
+    padding: 15px;
+    border: none;
+    background: rgb(243, 243, 243);
+    border-radius: 10px;
+    font-size: 15px;
+    outline: none;
+}
+form textarea
+{
+    height: 120px;
+    resize: none;
+}
+form button
+{
+    width: 150px;
+    padding: 14px 20px;
+    background: #A9BE66;
+    border: none;
+    border-radius: 30px;
+    font-size: 15px;
+    cursor: pointer;
+    color: white;
+    font-weight: 600;
+    transition: 0.3s;
+}
+form button:hover
+{
+    background: greenyellow;
+}
+.contact-image
+{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+.contact-image img {
+    width: 100%;
+    border-radius: 25px;
+    object-fit: cover;
+}
+@media (max-width: 768px)
+{
+    .contact-container
+    {
+        flex-direction: column;
+        text-align: center;
+    }
+    form button
+    {
+        margin: 0 auto;
+    }
+    .contact-image img
+    {
+        max-width: 90%;
+    }
+}
